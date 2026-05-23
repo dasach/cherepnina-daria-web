@@ -13,3 +13,7 @@ th {
     font-weight: bold;
     text-align: center;
 }
+td {
+    padding: 12px;
+    text-align: left;
+}
