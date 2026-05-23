@@ -16,4 +16,7 @@ th {
 td {
     padding: 12px;
     text-align: left;
+    background-color: #f9f9f9;
+    font-style: italic;
+    border-radius: 8px;
 }
