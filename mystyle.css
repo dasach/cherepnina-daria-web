@@ -7,3 +7,8 @@ h1 {
     text-align: center;
     color: darkblue;
 }
+th {
+    background-color: lightgray;
+    font-weight: bold;
+    text-align: center;
+}
