@@ -13,3 +13,7 @@ th {
     font-weight: bold;
     text-align: center;
 }
+td {
+    background-color: #f9f9f9;
+    font-style: italic;
+}
