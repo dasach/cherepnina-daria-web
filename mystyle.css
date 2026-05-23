@@ -8,3 +8,8 @@ h1 {
     color: darkgreen;
     font-size: 32px;
 }
+th {
+    background-color: lightgray;
+    font-weight: bold;
+    text-align: center;
+}
